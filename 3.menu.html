@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú – Naturaleza y Café</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style/base.css">
+    <link rel="stylesheet" href="style/menu.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="1.inicio.html" class="logo">
+            <img src="img/logo NC.png" alt="Logo Naturaleza y Café">
+        </a>
+
+        <h2>Naturaleza y Café</h2>
+
+        <button class="menu-toggle" id="menuBtn" aria-label="Abrir menú">
+            <ion-icon name="menu-outline"></ion-icon>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="1.inicio.html">Inicio</a>
+            <a href="2.historia.html">Historia</a>
+            <a href="3.menu.html" class="active">Menú</a>
+            <a href="4.arte.html">Arte</a>
+        </nav>
+    </header>
+
+    <!-- BANNER PORTADA -->
+    <section class="menu-banner">
+        <div class="menu-banner-texto">
+            <h1>Menú</h1>
+            <p>El sabor que alegra tu día</p>
+        </div>
+        <div class="menu-banner-img">
+            <img src="img/portada.jpg" alt="Portada del menú">
+        </div>
+    </section>
+
+    <!-- COMIDAS -->
+    <section class="menu-section">
+        <div class="section-intro">
+            <h2>Comidas con sabor a tradición</h2>
+            <p>El auténtico sazón que hace sentir en casa, celebrando los sabores que identifican.</p>
+        </div>
+
+        <div class="menu-grid three-grid">
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Frijolada frita con chicharrón.jpeg" alt="Frijolada frita con chicharrón">
+                    <span class="image-tag">Frijolada frita con chicharrón</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Choripán.jpg" alt="Choripán">
+                    <span class="image-tag">Choripán</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Frijolada con huevo.jpeg" alt="Frijolada con huevo">
+                    <span class="image-tag">Frijolada con huevo</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- BEBIDAS -->
+    <section class="menu-section alternate">
+        <div class="section-intro">
+            <h2>Bebidas que acompañan tus momentos</h2>
+            <p>Desde bebidas calientes hasta opciones refrescantes para disfrutar en cualquier momento del día.</p>
+        </div>
+
+        <div class="menu-grid four-grid">
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Iceed coffe.jpeg" alt="Iced coffee">
+                    <span class="image-tag">Iced Coffee</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Chocolate.jpeg" alt="Chocolate">
+                    <span class="image-tag">Chocolate</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Granizado.jpeg" alt="Granizado">
+                    <span class="image-tag">Granizado</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Capuchino.jpeg" alt="Capuchino">
+                    <span class="image-tag">Capuchino</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- POSTRES -->
+    <section class="menu-section">
+        <div class="section-intro">
+            <h2>Un gustito no se le niega a nadie</h2>
+            <p>Pequeños gustos llenos de sabor para disfrutar en cualquier momento del día.</p>
+        </div>
+
+        <div class="menu-grid three-grid">
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Arroz con leche.jpeg" alt="Arroz con leche">
+                    <span class="image-tag">Arroz con leche</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Bizcocho de piña con coco.jpeg" alt="Bizcocho de piña con coco">
+                    <span class="image-tag">Bizcocho de piña con coco</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Buñuelos.jpeg" alt="Buñuelos">
+                    <span class="image-tag">Buñuelos</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section class="menu-section alternate">
+        <div class="section-intro">
+            <h2>Especialidades del día</h2>
+            <p>Platillos especiales preparados para compartir y disfrutar en familia.</p>
+        </div>
+
+        <div class="menu-grid three-grid">
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Chancho con yuca.jpeg" alt="Chancho con yuca">
+                    <span class="image-tag">Chancho con yuca</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Sopa de cuajada.jpeg" alt="Sopa de cuajada">
+                    <span class="image-tag">Sopa de cuajada</span>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <div class="image-wrapper">
+                    <img src="img/Sopa de patitas de chancho.jpeg" alt="Sopa de patitas de chancho">
+                    <span class="image-tag">Sopa de patitas de chancho</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- VER MENÚ COMPLETO -->
+    <section class="menu-link-section">
+        <h3>¿Deseas ver el menú completo con todos los platillos y precios?</h3>
+        <p>Explora nuestro menú oficial y descubre todo lo que tenemos preparado para ti.</p>
+        <a href="https://www.canva.com/design/DAG2vzAIApo/QyN2EczlUxBjAFMnS08K6A/edit"
+           class="btn-principal"
+           target="_blank"
+           rel="noopener">
+            Ver menú
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="img/logo NC.png" alt="Logo Naturaleza y Café">
+        </div>
+
+        <div class="footer-redes">
+            <a href="https://www.instagram.com/naturalezaycafesn" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/cafeymerienda/" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://www.tiktok.com/@naturaleza.y.caf" target="_blank" rel="noopener" aria-label="TikTok">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+        </div>
+
+        <div class="footer-info">
+            <div>
+                <h5>Contáctanos</h5>
+                <p>(505) 8219 8932<br>2710 3075</p>
+            </div>
+            <div>
+                <h5>Horarios</h5>
+                <p>Martes a Domingo<br>08:00 a.m. – 06:00 p.m.</p>
+            </div>
+            <div>
+                <h5>Dirección</h5>
+                <p>Carretera Estelí, San Nicolás<br>Km 142 y medio<br>Estelí, Nicaragua</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="js/pagnyc.js"></script>
+</body>
+</html>

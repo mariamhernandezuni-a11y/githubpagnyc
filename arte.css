@@ -1,0 +1,284 @@
+/* ===HERO=== */
+.hero {
+    text-align: center;
+    padding: 122px 20px 30px;
+}
+
+.hero h2 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    font-weight: 400;
+    color: var(--cafe-medio);
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    color: var(--cafe-claro);
+    margin-top: 10px;
+    line-height: 1.65;
+}
+
+/* ===SLIDER PET-FRIENDLY (decorativo)=== */
+.pet-friendly {
+    padding: 0 30px 20px;
+}
+
+/* ===SECCIÓN TEXTO GENÉRICA=== */
+.texto {
+    background-color: var(--crema);
+    padding: 56px 48px 40px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.texto h3 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.3rem, 3vw, 1.85rem);
+    font-weight: 400;
+    color: var(--cafe-medio);
+    margin-bottom: 1rem;
+    line-height: 1.35;
+}
+
+.texto p {
+    font-size: 1rem;
+    color: var(--cafe-claro);
+    line-height: 1.75;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* ===GALERÍA==== */
+.galeria-section {
+    background-color: var(--crema-oscura);
+    padding: 50px 30px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: var(--radio-img);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(58, 44, 30, 0.10);
+}
+
+.galeria img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(58, 44, 30, 0.18);
+}
+
+.galeria-section .descripcion {
+    text-align: center;
+    font-size: 1rem;
+    color: var(--cafe-claro);
+    line-height: 1.75;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ===MOSAICO — slideshow=== */
+.mosaico-titulo {
+    background-color: var(--crema);
+    text-align: center;
+    padding: 48px 40px 20px;
+}
+
+.mosaico-titulo h2 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+    font-weight: 400;
+    color: var(--cafe-medio);
+    letter-spacing: 0.02em;
+}
+
+.mosaico {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    min-height: 380px;
+    max-height: 520px;
+    overflow: hidden;
+    background-color: var(--cafe-oscuro);
+}
+
+.mosaico::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(30, 20, 10, 0.25) 0%,
+        rgba(30, 20, 10, 0.45) 60%,
+        rgba(30, 20, 10, 0.65) 100%
+    );
+    z-index: 1;
+}
+
+.mosaico-bg {
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+    z-index: 0;
+}
+
+.mosaico-bg.activo {
+    opacity: 1;
+}
+
+.mosaico-texto {
+    background-color: var(--crema);
+    text-align: center;
+    padding: 28px 40px 40px;
+}
+
+.mosaico-texto p {
+    font-size: 1rem;
+    color: var(--cafe-claro);
+    line-height: 1.75;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ===UBICACIÓN=== */
+.ubicacion {
+    background-color: var(--crema);
+    text-align: center;
+    padding: 80px 40px 88px;
+    border-top: 1px solid rgba(122, 154, 82, 0.15);
+}
+
+/* ===SECCIÓN NATURALEZA (texto + imágenes)==== */
+.seccion-naturaleza {
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    border: 3px solid var(--verde-button);
+    background: var(--crema);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.seccion-naturaleza .texto {
+    width: 35%;
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+.seccion-naturaleza .texto p {
+    font-family: var(--fuente-titulo);
+    font-size: 1.05rem;
+    color: var(--cafe-medio);
+    line-height: 2;
+}
+
+.imagenes {
+    width: 65%;
+    display: flex;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.imagenes img {
+    height: 500px;
+    object-fit: cover;
+    border: 2px solid var(--verde-button);
+    flex-shrink: 0;
+}
+
+.imagenes img:first-child {
+    width: 420px;
+}
+
+.imagenes img:last-child {
+    width: 420px;
+    margin-right: -220px;
+}
+
+/* ===SLIDER CARRU==== */
+.carru {
+    padding: 0 30px 20px;
+}
+
+/* ===TEXTO FINAL=== */
+.texto-final {
+    text-align: center;
+    padding: 20px 40px 60px;
+    background-color: var(--crema);
+}
+
+.texto-final p {
+    font-size: 1rem;
+    color: var(--cafe-claro);
+    line-height: 1.75;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ===RESPONSIVE — Móvil (≤ 600px)=== */
+@media (max-width: 600px) {
+    .hero {
+        padding-top: 82px;
+    }
+
+    .hero h2 {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria img {
+        height: 260px;
+    }
+
+    .seccion-naturaleza {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .seccion-naturaleza .texto {
+        width: 100%;
+    }
+
+    .imagenes {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .imagenes img,
+    .imagenes img:first-child,
+    .imagenes img:last-child {
+        width: 100%;
+        height: 220px;
+        margin-right: 0;
+    }
+
+    .texto,
+    .texto-final {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .ubicacion {
+        padding: 60px 20px 68px;
+    }
+}
